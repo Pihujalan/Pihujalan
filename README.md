@@ -10,23 +10,35 @@ Looking for SDE, backend and AI roles from 2027 &nbsp;·&nbsp; [portfolio](https
 
 <br>
 
-<a href="https://railsamay.vercel.app"><img src="assets/card-railsamay.svg" width="100%" alt="RailSamay: tells you why your train is late, station by station, on real data"></a>
-<p align="center"><a href="https://railsamay.vercel.app"><b>open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/Pihujalan/railsamay">code</a></p>
+<a href="https://railsamay.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-railsamay-dark.svg"><img src="assets/card-railsamay.svg" width="100%" alt="railsamay"></picture></a>
 
-<a href="https://rollsafe-pihu-hhd3a3dsgda5ddba.centralindia-01.azurewebsites.net/"><img src="assets/card-rollsafe.svg" width="100%" alt="RollSafe: tests a MongoDB schema change on real documents, both ways, before you ship"></a>
-<p align="center"><a href="https://rollsafe-pihu-hhd3a3dsgda5ddba.centralindia-01.azurewebsites.net/"><b>open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/Pihujalan/RollSafe">code</a></p>
+Tells you why your train is late, station by station, using real Indian Railways running data. A station master's one tap updates every station after it.<br>
+<a href="https://railsamay.vercel.app"><b>open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/Pihujalan/railsamay">code</a>
 
-<a href="https://github.com/Pihujalan/witness"><img src="assets/card-witness.svg" width="100%" alt="Witness: an AI agent can ask to move money, it can never approve itself"></a>
-<p align="center"><a href="https://github.com/Pihujalan/witness"><b>code</b></a></p>
+<a href="https://rollsafe-pihu-hhd3a3dsgda5ddba.centralindia-01.azurewebsites.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rollsafe-dark.svg"><img src="assets/card-rollsafe.svg" width="100%" alt="rollsafe"></picture></a>
 
-<a href="https://mailpilot-nu-three.vercel.app"><img src="assets/card-mailpilot.svg" width="100%" alt="MailPilot: cold emails from your own Gmail, with follow-ups only to people who didn't reply"></a>
-<p align="center"><a href="https://mailpilot-nu-three.vercel.app"><b>open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/Pihujalan/mailpilot">code</a></p>
+Tests a MongoDB schema change against real sample documents, forward and rollback, and tells you SAFE, WARN or BLOCK before you ship it.<br>
+<a href="https://rollsafe-pihu-hhd3a3dsgda5ddba.centralindia-01.azurewebsites.net/"><b>open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/Pihujalan/RollSafe">code</a>
 
-<a href="https://pulse-three-mocha.vercel.app"><img src="assets/card-pulse.svg" width="100%" alt="Pulse: goal sheets and quarterly check-ins"></a>
-<p align="center"><a href="https://pulse-three-mocha.vercel.app"><b>open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/Pihujalan/pulse">code</a></p>
+<a href="https://github.com/Pihujalan/witness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-witness-dark.svg"><img src="assets/card-witness.svg" width="100%" alt="witness"></picture></a>
 
-<a href="https://pypi.org/project/authforge/"><img src="assets/card-authforge.svg" width="100%" alt="AuthForge: drop-in sign-in for FastAPI apps"></a>
-<p align="center"><a href="https://pypi.org/project/authforge/"><b>pypi</b></a> &nbsp;·&nbsp; <a href="https://github.com/Pihujalan/AuthForge">code</a></p>
+A gateway between an AI agent and a payment API. The agent can ask to move money, but fixed rules decide, a human approves anything risky, and every decision goes into a hash-chained log.<br>
+<a href="https://github.com/Pihujalan/witness">code</a>
+
+<a href="https://mailpilot-nu-three.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mailpilot-dark.svg"><img src="assets/card-mailpilot.svg" width="100%" alt="mailpilot"></picture></a>
+
+Writes cold emails with AI, sends them from your own Gmail, and follows up after 3 days only with people who haven't replied.<br>
+<a href="https://mailpilot-nu-three.vercel.app"><b>open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/Pihujalan/mailpilot">code</a>
+
+<a href="https://pulse-three-mocha.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pulse-dark.svg"><img src="assets/card-pulse.svg" width="100%" alt="pulse"></picture></a>
+
+Goal sheets, manager approvals and quarterly check-ins for teams moving off spreadsheets. Built solo for the AtomQuest hackathon.<br>
+<a href="https://pulse-three-mocha.vercel.app"><b>open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/Pihujalan/pulse">code</a>
+
+<a href="https://pypi.org/project/authforge/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-authforge-dark.svg"><img src="assets/card-authforge.svg" width="100%" alt="authforge"></picture></a>
+
+A sign-in library for FastAPI apps, published on PyPI: rotating refresh tokens, MFA, roles and separate tenants. I used it for the sign-in at VOPAIS.<br>
+<a href="https://pypi.org/project/authforge/"><b>pypi</b></a> &nbsp;·&nbsp; <a href="https://github.com/Pihujalan/AuthForge">code</a>
 
 <br>
 

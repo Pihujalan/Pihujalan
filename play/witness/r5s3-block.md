@@ -1,0 +1,5 @@
+<p align="center"><img src="art/verdict-5-right.svg" width="100%" alt="Right. The answer is BLOCK. Refunds of ₹50,000 or more are blocked outright. It is a hard limit."></p>
+
+<p align="center"><a href="score-4.md"><img src="art/btn-score.svg" width="31%" alt="See my score"></a></p>
+
+<p align="center"><sub>Round 5 of 5 · score 4 · <a href="https://github.com/Pihujalan">back to profile</a></sub></p>

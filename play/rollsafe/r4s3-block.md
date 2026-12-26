@@ -1,0 +1,5 @@
+<p align="center"><img src="art/verdict-4-right.svg" width="100%" alt="Right. The answer is BLOCK. Ravi's status is "paused", which the new schema no longer allows."></p>
+
+<p align="center"><a href="r5s4.md"><img src="art/btn-next.svg" width="31%" alt="Next round"></a></p>
+
+<p align="center"><sub>Round 4 of 5 · score 4 · <a href="https://github.com/Pihujalan">back to profile</a></sub></p>
